@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 |---|---|---|---|
 | [The Severity Matrix](./practice/sql/the-severity-matrix) | SQL | Medium | 2026-11-17 |
 | [What the Shelf Never Sold](./practice/sql/what-the-shelf-never-sold) | SQL | Medium | 2026-11-07 |
-| [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Medium | 2026-11-07 |
+| [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-11-07 |
 | [Verify Commit ID Uniqueness](./practice/sql/verify-commit-id-uniqueness) | SQL | Easy | 2026-11-07 |
 | [High Price Products](./practice/sql/high-price-products) | SQL | Easy | 2026-11-06 |
 | [After Hours API Calls](./practice/sql/after-hours-api-calls) | SQL | Medium | 2026-11-06 |
