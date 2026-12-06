@@ -49,7 +49,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [Love and Loathing](./practice/sql/love-and-loathing) | SQL | Hard | 2026-10-26 |
 | [Trim Endpoints Right](./practice/sql/trim-endpoints-right) | SQL | Easy | 2026-10-26 |
 | [API Calls With and Without Errors](./practice/sql/api-calls-with-and-without-errors) | SQL | Medium | 2026-10-25 |
-| [Top Per Category](./practice/sql/top-per-category) | SQL | Hard | 2026-10-24 |
+| [Top Per Category](./practice/sql/top-per-category) | SQL | Medium | 2026-10-24 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-10-24 |
 | [Error Hall of Fame](./practice/sql/error-hall-of-fame) | SQL | Medium | 2026-10-24 |
 | [Trend Spotter](./practice/sql/trend-spotter) | SQL | Medium | 2026-10-24 |
