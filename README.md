@@ -103,7 +103,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [Personal Best](./practice/data_modeling/personal-best) | Data Modeling | Easy | 2026-10-17 |
 | [Where Everyone Was](./practice/data_modeling/where-everyone-was) | Data Modeling | Easy | 2026-10-17 |
 | [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Easy | 2026-10-17 |
-| [Bronze Medal](./practice/sql/bronze-medal) | SQL | Easy | 2026-10-16 |
+| [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-10-16 |
 | [Buyers Who Never Browsed](./practice/sql/buyers-who-never-browsed) | SQL | Medium | 2026-10-16 |
 | [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-10-16 |
 
