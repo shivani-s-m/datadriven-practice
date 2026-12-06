@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [The Severity Matrix](./practice/sql/the-severity-matrix) | SQL | Medium | 2026-11-17 |
+| [The Severity Matrix](./practice/sql/the-severity-matrix) | SQL | Hard | 2026-11-17 |
 | [What the Shelf Never Sold](./practice/sql/what-the-shelf-never-sold) | SQL | Hard | 2026-11-07 |
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-11-07 |
 | [Verify Commit ID Uniqueness](./practice/sql/verify-commit-id-uniqueness) | SQL | Easy | 2026-11-07 |
