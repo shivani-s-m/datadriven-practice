@@ -64,7 +64,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [The February Cohort](./practice/sql/the-february-cohort) | SQL | Easy | 2026-10-23 |
 | [Pipeline Run History](./practice/sql/pipeline-run-history) | SQL | Easy | 2026-10-23 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-10-22 |
-| [The Spending Rhythm](./practice/sql/the-spending-rhythm) | SQL | Easy | 2026-10-22 |
+| [The Spending Rhythm](./practice/sql/the-spending-rhythm) | SQL | Medium | 2026-10-22 |
 | [Ghost Products](./practice/sql/ghost-products) | SQL | Easy | 2026-10-22 |
 | [The Ones That Woke Us](./practice/spark/the-ones-that-woke-us) | Spark | Medium | 2026-10-22 |
 | [Product Name Letter Replace](./practice/spark/product-name-letter-replace) | Spark | Easy | 2026-10-22 |
