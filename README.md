@@ -90,7 +90,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [Deploy Count by Service](./practice/sql/deploy-count-by-service) | SQL | Easy | 2026-10-18 |
 | [The Churner Who Came Back](./practice/data_modeling/the-churner-who-came-back) | Data Modeling | Hard | 2026-10-18 |
 | [Weekend Warriors](./practice/sql/weekend-warriors) | SQL | Easy | 2026-10-18 |
-| [Open Threads](./practice/data_modeling/open-threads) | Data Modeling | Medium | 2026-10-18 |
+| [Open Threads](./practice/data_modeling/open-threads) | Data Modeling | Easy | 2026-10-18 |
 | [Average Results for Python Searches](./practice/sql/average-results-for-python-searches) | SQL | Medium | 2026-10-17 |
 | [Tenure Mentorship Match](./practice/sql/tenure-mentorship-match) | SQL | Medium | 2026-10-17 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-10-17 |
