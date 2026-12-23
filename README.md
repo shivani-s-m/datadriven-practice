@@ -93,7 +93,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [Open Threads](./practice/data_modeling/open-threads) | Data Modeling | Easy | 2026-10-18 |
 | [Average Results for Python Searches](./practice/sql/average-results-for-python-searches) | SQL | Medium | 2026-10-17 |
 | [Tenure Mentorship Match](./practice/sql/tenure-mentorship-match) | SQL | Medium | 2026-10-17 |
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-10-17 |
+| [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-10-17 |
 | [Active API Tokens](./practice/sql/active-api-tokens) | SQL | Easy | 2026-10-17 |
 | [What Changed Overnight](./practice/python/what-changed-overnight) | Python | Hard | 2026-10-17 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-10-17 |
