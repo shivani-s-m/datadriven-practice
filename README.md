@@ -81,7 +81,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [Content Type Distribution](./practice/sql/content-type-distribution) | SQL | Easy | 2026-10-20 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-10-20 |
 | [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-10-19 |
-| [Power Users by Session Activity](./practice/sql/power-users-by-session-activity) | SQL | Medium | 2026-10-19 |
+| [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-10-19 |
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-10-19 |
 | [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-10-19 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-10-19 |
