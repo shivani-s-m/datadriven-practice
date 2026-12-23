@@ -76,7 +76,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [The One-Way Street](./practice/python/the-one-way-street) | Python | Medium | 2026-10-21 |
 | [The Never-Ending Sequence](./practice/python/the-never-ending-sequence) | Python | Easy | 2026-10-21 |
 | [Saying Too Much](./practice/sql/saying-too-much) | SQL | Hard | 2026-10-20 |
-| [Annual Cloud Spend Summary](./practice/sql/annual-cloud-spend-summary) | SQL | Easy | 2026-10-20 |
+| [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-10-20 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-10-20 |
 | [Content Type Distribution](./practice/sql/content-type-distribution) | SQL | Easy | 2026-10-20 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-10-20 |
