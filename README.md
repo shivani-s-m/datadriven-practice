@@ -31,7 +31,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [The Vanishing State](./practice/data_modeling/the-vanishing-state) | Data Modeling | Hard | 2026-10-30 |
 | [Price Rank](./practice/sql/price-rank) | SQL | Easy | 2026-10-30 |
 | [The Regulars](./practice/sql/the-regulars) | SQL | Medium | 2026-10-30 |
-| [Normalization Tradeoffs in Practice](./practice/sql/normalization-tradeoffs-in-practice) | SQL | Easy | 2026-10-30 |
+| [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-10-30 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-10-30 |
 | [First Among Equals](./practice/sql/first-among-equals) | SQL | Medium | 2026-10-30 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-10-30 |
