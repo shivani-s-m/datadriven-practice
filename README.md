@@ -74,7 +74,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [Gathering Dust](./practice/spark/gathering-dust) | Spark | Easy | 2026-10-21 |
 | [The Celebrity Problem](./practice/data_modeling/the-celebrity-problem) | Data Modeling | Medium | 2026-10-21 |
 | [The One-Way Street](./practice/python/the-one-way-street) | Python | Medium | 2026-10-21 |
-| [The Never-Ending Sequence](./practice/python/the-never-ending-sequence) | Python | Easy | 2026-10-21 |
+| [Try Again Later](./practice/python/try-again-later) | Python | Easy | 2026-10-21 |
 | [Saying Too Much](./practice/sql/saying-too-much) | SQL | Hard | 2026-10-20 |
 | [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-10-20 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-10-20 |
