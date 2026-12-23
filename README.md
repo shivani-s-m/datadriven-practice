@@ -78,7 +78,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [Saying Too Much](./practice/sql/saying-too-much) | SQL | Hard | 2026-10-20 |
 | [Years in the Cloud](./practice/sql/years-in-the-cloud) | SQL | Easy | 2026-10-20 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-10-20 |
-| [Content Type Distribution](./practice/sql/content-type-distribution) | SQL | Easy | 2026-10-20 |
+| [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-10-20 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2026-10-20 |
 | [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-10-19 |
 | [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-10-19 |
