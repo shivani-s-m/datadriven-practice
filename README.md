@@ -104,7 +104,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [Where Everyone Was](./practice/data_modeling/where-everyone-was) | Data Modeling | Easy | 2026-10-17 |
 | [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Medium | 2026-10-17 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-10-16 |
-| [Buyers Who Never Browsed](./practice/sql/buyers-who-never-browsed) | SQL | Medium | 2026-10-16 |
+| [Sight Unseen](./practice/sql/sight-unseen) | SQL | Medium | 2026-10-16 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-10-16 |
 
 <!-- datadriven:index:end -->
