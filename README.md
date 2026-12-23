@@ -87,7 +87,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-10-19 |
 | [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-10-18 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-10-18 |
-| [Deploy Count by Service](./practice/sql/deploy-count-by-service) | SQL | Easy | 2026-10-18 |
+| [Never Quite Finished](./practice/sql/never-quite-finished) | SQL | Easy | 2026-10-18 |
 | [The Churner Who Came Back](./practice/data_modeling/the-churner-who-came-back) | Data Modeling | Medium | 2026-10-18 |
 | [Weekend Warriors](./practice/sql/weekend-warriors) | SQL | Medium | 2026-10-18 |
 | [Open Threads](./practice/data_modeling/open-threads) | Data Modeling | Easy | 2026-10-18 |
