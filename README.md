@@ -82,7 +82,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [Top Performing Models](./practice/sql/top-performing-models) | SQL | Medium | 2026-10-20 |
 | [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-10-19 |
 | [Power Users by Session Activity](./practice/sql/power-users-by-session-activity) | SQL | Medium | 2026-10-19 |
-| [The Row Count Surprise](./practice/sql/the-row-count-surprise) | SQL | Easy | 2026-10-19 |
+| [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-10-19 |
 | [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-10-19 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-10-19 |
 | [Spending by Account Status](./practice/sql/spending-by-account-status) | SQL | Medium | 2026-10-18 |
