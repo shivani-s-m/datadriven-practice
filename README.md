@@ -54,7 +54,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [Error Hall of Fame](./practice/sql/error-hall-of-fame) | SQL | Medium | 2026-10-24 |
 | [Trend Spotter](./practice/sql/trend-spotter) | SQL | Medium | 2026-10-24 |
 | [Ad Revenue 2026](./practice/sql/ad-revenue-year) | SQL | Medium | 2026-10-24 |
-| [Rate Limit Rules Per Endpoint](./practice/sql/rate-limit-rules-per-endpoint) | SQL | Medium | 2026-10-23 |
+| [Mercy at the Gate](./practice/sql/mercy-at-the-gate) | SQL | Medium | 2026-10-23 |
 | [Who's Looking](./practice/sql/who-s-looking) | SQL | Medium | 2026-10-23 |
 | [One Step Behind](./practice/python/one-step-behind) | Python | Medium | 2026-10-23 |
 | [The Roster](./practice/sql/the-roster) | SQL | Easy | 2026-10-23 |
