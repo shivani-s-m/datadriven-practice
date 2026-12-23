@@ -85,7 +85,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-10-19 |
 | [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-10-19 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-10-19 |
-| [Spending by Account Status](./practice/sql/spending-by-account-status) | SQL | Medium | 2026-10-18 |
+| [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-10-18 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-10-18 |
 | [Deploy Count by Service](./practice/sql/deploy-count-by-service) | SQL | Easy | 2026-10-18 |
 | [The Churner Who Came Back](./practice/data_modeling/the-churner-who-came-back) | Data Modeling | Medium | 2026-10-18 |
