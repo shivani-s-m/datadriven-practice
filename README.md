@@ -70,7 +70,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [Product Name Letter Replace](./practice/spark/product-name-letter-replace) | Spark | Easy | 2026-10-22 |
 | [Top Repos by Successful Builds](./practice/spark/top-repos-by-successful-builds) | Spark | Easy | 2026-10-22 |
 | [The Scorched Earth Reviews](./practice/spark/the-scorched-earth-reviews) | Spark | Easy | 2026-10-22 |
-| [The Word Flipper](./practice/python/the-word-flipper) | Python | Easy | 2026-10-22 |
+| [The Last Word](./practice/python/the-last-word) | Python | Easy | 2026-10-22 |
 | [Never-Ordered Products](./practice/spark/never-ordered-products) | Spark | Easy | 2026-10-21 |
 | [The Celebrity Problem](./practice/data_modeling/the-celebrity-problem) | Data Modeling | Medium | 2026-10-21 |
 | [The One-Way Street](./practice/python/the-one-way-street) | Python | Medium | 2026-10-21 |
