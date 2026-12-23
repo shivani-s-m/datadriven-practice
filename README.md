@@ -18,7 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [Three Peaks](./practice/sql/three-peaks) | SQL | Hard | 2026-11-06 |
 | [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-11-05 |
 | [Buried Digits](./practice/sql/buried-digits) | SQL | Medium | 2026-11-05 |
-| [Mentorship User Pairs](./practice/sql/mentorship-user-pairs) | SQL | Medium | 2026-11-05 |
+| [Unlikely Mentors](./practice/sql/unlikely-mentors) | SQL | Medium | 2026-11-05 |
 | [The Org Chart in Numbers](./practice/sql/the-org-chart-in-numbers) | SQL | Easy | 2026-11-05 |
 | [Between Two Screens](./practice/sql/between-two-screens) | SQL | Hard | 2026-11-04 |
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-11-04 |
