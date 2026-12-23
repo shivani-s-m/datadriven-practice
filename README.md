@@ -58,7 +58,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [Who's Looking](./practice/sql/who-s-looking) | SQL | Medium | 2026-10-23 |
 | [One Step Behind](./practice/python/one-step-behind) | Python | Medium | 2026-10-23 |
 | [The Roster](./practice/sql/the-roster) | SQL | Easy | 2026-10-23 |
-| [Non-Trivial Fatal Errors](./practice/sql/non-trivial-fatal-errors) | SQL | Medium | 2026-10-23 |
+| [Famous Last Words](./practice/sql/famous-last-words) | SQL | Medium | 2026-10-23 |
 | [Metric Volatility Gap](./practice/sql/metric-volatility-gap) | SQL | Easy | 2026-10-23 |
 | [Most Recent Token Usage](./practice/sql/most-recent-token-usage) | SQL | Easy | 2026-10-23 |
 | [The February Cohort](./practice/sql/the-february-cohort) | SQL | Easy | 2026-10-23 |
