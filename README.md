@@ -60,7 +60,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [The Roster](./practice/sql/the-roster) | SQL | Easy | 2026-10-23 |
 | [Famous Last Words](./practice/sql/famous-last-words) | SQL | Medium | 2026-10-23 |
 | [Metric Volatility Gap](./practice/sql/metric-volatility-gap) | SQL | Easy | 2026-10-23 |
-| [Most Recent Token Usage](./practice/sql/most-recent-token-usage) | SQL | Easy | 2026-10-23 |
+| [Last Key Standing](./practice/sql/last-key-standing) | SQL | Easy | 2026-10-23 |
 | [Class of February](./practice/sql/class-of-february) | SQL | Easy | 2026-10-23 |
 | [Long Time Running](./practice/sql/long-time-running) | SQL | Medium | 2026-10-23 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-10-22 |
