@@ -32,7 +32,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [Price Rank](./practice/sql/price-rank) | SQL | Easy | 2026-10-30 |
 | [The Regulars](./practice/sql/the-regulars) | SQL | Medium | 2026-10-30 |
 | [Normalization Tradeoffs in Practice](./practice/sql/normalization-tradeoffs-in-practice) | SQL | Easy | 2026-10-30 |
-| [Ad Revenue by Age Bucket](./practice/sql/ad-revenue-by-age-bucket) | SQL | Easy | 2026-10-30 |
+| [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-10-30 |
 | [First Among Equals](./practice/sql/first-among-equals) | SQL | Medium | 2026-10-30 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-10-30 |
 | [In Plain View](./practice/sql/in-plain-view) | SQL | Easy | 2026-10-30 |
