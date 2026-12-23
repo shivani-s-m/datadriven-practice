@@ -68,7 +68,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [Ghost Products](./practice/sql/ghost-products) | SQL | Easy | 2026-10-22 |
 | [The Ones That Woke Us](./practice/spark/the-ones-that-woke-us) | Spark | Medium | 2026-10-22 |
 | [Product Name Letter Replace](./practice/spark/product-name-letter-replace) | Spark | Easy | 2026-10-22 |
-| [Top Repos by Successful Builds](./practice/spark/top-repos-by-successful-builds) | Spark | Easy | 2026-10-22 |
+| [All Green](./practice/spark/all-green) | Spark | Easy | 2026-10-22 |
 | [The Scorched Earth Reviews](./practice/spark/the-scorched-earth-reviews) | Spark | Easy | 2026-10-22 |
 | [The Last Word](./practice/python/the-last-word) | Python | Easy | 2026-10-22 |
 | [Never-Ordered Products](./practice/spark/never-ordered-products) | Spark | Easy | 2026-10-21 |
