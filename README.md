@@ -29,7 +29,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [Cheapest CDN Route](./practice/sql/cheapest-cdn-route) | SQL | Easy | 2026-10-30 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-10-30 |
 | [The Vanishing State](./practice/data_modeling/the-vanishing-state) | Data Modeling | Hard | 2026-10-30 |
-| [Price Rank](./practice/sql/price-rank) | SQL | Easy | 2026-10-30 |
+| [Expensive Neighbors](./practice/sql/expensive-neighbors) | SQL | Easy | 2026-10-30 |
 | [The Regulars](./practice/sql/the-regulars) | SQL | Medium | 2026-10-30 |
 | [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-10-30 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-10-30 |
