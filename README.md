@@ -41,7 +41,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [The Streak Breaker](./practice/python/the-streak-breaker) | Python | Easy | 2026-10-29 |
 | [Before the First Word](./practice/spark/before-the-first-word) | Spark | Easy | 2026-10-28 |
 | [The Price of a Tap](./practice/sql/the-price-of-a-tap) | SQL | Hard | 2026-10-27 |
-| [Retargeting Campaign Impressions](./practice/sql/retargeting-campaign-impressions) | SQL | Easy | 2026-10-27 |
+| [The Ad Came Back](./practice/sql/the-ad-came-back) | SQL | Easy | 2026-10-27 |
 | [Top Deployed Model](./practice/sql/top-deployed-model) | SQL | Medium | 2026-10-27 |
 | [Follow the Money](./practice/sql/follow-the-money) | SQL | Easy | 2026-10-27 |
 | [First Name Basis](./practice/sql/first-name-basis) | SQL | Medium | 2026-10-27 |
