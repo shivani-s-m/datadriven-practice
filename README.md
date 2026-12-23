@@ -83,7 +83,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [Double Vision](./practice/sql/double-vision) | SQL | Medium | 2026-10-19 |
 | [Down the Rabbit Hole](./practice/sql/down-the-rabbit-hole) | SQL | Medium | 2026-10-19 |
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-10-19 |
-| [Users With Purchase Events](./practice/sql/users-with-purchase-events) | SQL | Easy | 2026-10-19 |
+| [Proof of Purchase](./practice/sql/proof-of-purchase) | SQL | Easy | 2026-10-19 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-10-19 |
 | [Friends in Low Standing](./practice/sql/friends-in-low-standing) | SQL | Medium | 2026-10-18 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-10-18 |
