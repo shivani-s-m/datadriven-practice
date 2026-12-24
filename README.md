@@ -48,7 +48,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [Open for Business](./practice/data_modeling/open-for-business) | Data Modeling | Medium | 2026-10-27 |
 | [Love and Loathing](./practice/sql/love-and-loathing) | SQL | Medium | 2026-10-26 |
 | [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2026-10-26 |
-| [API Calls With and Without Errors](./practice/sql/api-calls-with-and-without-errors) | SQL | Easy | 2026-10-25 |
+| [Where Trouble Lives](./practice/sql/where-trouble-lives) | SQL | Easy | 2026-10-25 |
 | [Crowd Favorites](./practice/sql/crowd-favorites) | SQL | Medium | 2026-10-24 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-10-24 |
 | [Error Hall of Fame](./practice/sql/error-hall-of-fame) | SQL | Medium | 2026-10-24 |
