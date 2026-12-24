@@ -59,7 +59,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [One Step Behind](./practice/python/one-step-behind) | Python | Medium | 2026-10-23 |
 | [Known Associates](./practice/sql/known-associates) | SQL | Easy | 2026-10-23 |
 | [Famous Last Words](./practice/sql/famous-last-words) | SQL | Medium | 2026-10-23 |
-| [Metric Volatility Gap](./practice/sql/metric-volatility-gap) | SQL | Easy | 2026-10-23 |
+| [Mood Swings at Work](./practice/sql/mood-swings-at-work) | SQL | Easy | 2026-10-23 |
 | [Last Key Standing](./practice/sql/last-key-standing) | SQL | Easy | 2026-10-23 |
 | [Class of February](./practice/sql/class-of-february) | SQL | Easy | 2026-10-23 |
 | [Long Time Running](./practice/sql/long-time-running) | SQL | Medium | 2026-10-23 |
