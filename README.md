@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [Where the Fleet Lives](./practice/sql/where-the-fleet-lives) | SQL | Hard | 2026-11-07 |
 | [Phantom Engineers](./practice/sql/phantom-engineers) | SQL | Easy | 2026-11-07 |
 | [The Top Shelf](./practice/sql/the-top-shelf) | SQL | Easy | 2026-11-06 |
-| [After Hours API Calls](./practice/sql/after-hours-api-calls) | SQL | Medium | 2026-11-06 |
+| [After the Desk Goes Dark](./practice/sql/after-the-desk-goes-dark) | SQL | Medium | 2026-11-06 |
 | [Poles Apart](./practice/sql/poles-apart) | SQL | Hard | 2026-11-06 |
 | [Three Peaks](./practice/sql/three-peaks) | SQL | Hard | 2026-11-06 |
 | [People by the Numbers](./practice/sql/people-by-the-numbers) | SQL | Easy | 2026-11-05 |
