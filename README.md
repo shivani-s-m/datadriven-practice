@@ -25,7 +25,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [Not That Alice](./practice/sql/not-that-alice) | SQL | Medium | 2026-11-03 |
 | [The Whole Audience](./practice/sql/the-whole-audience) | SQL | Medium | 2026-11-02 |
 | [Ebb and Flow](./practice/sql/ebb-and-flow) | SQL | Hard | 2026-10-31 |
-| [Services With Most Error Occurrences](./practice/sql/services-with-most-error-occurrences) | SQL | Medium | 2026-10-30 |
+| [Personal Worst](./practice/sql/personal-worst) | SQL | Medium | 2026-10-30 |
 | [Excess Baggage](./practice/sql/excess-baggage) | SQL | Easy | 2026-10-30 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-10-30 |
 | [The Vanishing State](./practice/data_modeling/the-vanishing-state) | Data Modeling | Hard | 2026-10-30 |
