@@ -53,7 +53,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-10-24 |
 | [Error Hall of Fame](./practice/sql/error-hall-of-fame) | SQL | Medium | 2026-10-24 |
 | [Trend Spotter](./practice/sql/trend-spotter) | SQL | Medium | 2026-10-24 |
-| [Ad Revenue 2026](./practice/sql/ad-revenue-year) | SQL | Medium | 2026-10-24 |
+| [The Price of a Glance](./practice/sql/the-price-of-a-glance) | SQL | Medium | 2026-10-24 |
 | [Mercy at the Gate](./practice/sql/mercy-at-the-gate) | SQL | Medium | 2026-10-23 |
 | [Who's Looking](./practice/sql/who-s-looking) | SQL | Medium | 2026-10-23 |
 | [One Step Behind](./practice/python/one-step-behind) | Python | Medium | 2026-10-23 |
