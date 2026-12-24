@@ -97,7 +97,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [Keys That Turned](./practice/sql/keys-that-turned) | SQL | Easy | 2026-10-17 |
 | [What Changed Overnight](./practice/python/what-changed-overnight) | Python | Hard | 2026-10-17 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-10-17 |
-| [Unique Searchers](./practice/sql/unique-searchers) | SQL | Easy | 2026-10-17 |
+| [The Search Party](./practice/sql/the-search-party) | SQL | Easy | 2026-10-17 |
 | [Model Students](./practice/sql/model-students) | SQL | Medium | 2026-10-17 |
 | [The Cloud Years](./practice/sql/the-cloud-years) | SQL | Easy | 2026-10-17 |
 | [Personal Best](./practice/data_modeling/personal-best) | Data Modeling | Medium | 2026-10-17 |
