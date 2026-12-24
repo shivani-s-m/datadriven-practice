@@ -57,7 +57,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [Mercy at the Gate](./practice/sql/mercy-at-the-gate) | SQL | Medium | 2026-10-23 |
 | [Who's Looking](./practice/sql/who-s-looking) | SQL | Medium | 2026-10-23 |
 | [One Step Behind](./practice/python/one-step-behind) | Python | Medium | 2026-10-23 |
-| [The Roster](./practice/sql/the-roster) | SQL | Easy | 2026-10-23 |
+| [Known Associates](./practice/sql/known-associates) | SQL | Easy | 2026-10-23 |
 | [Famous Last Words](./practice/sql/famous-last-words) | SQL | Medium | 2026-10-23 |
 | [Metric Volatility Gap](./practice/sql/metric-volatility-gap) | SQL | Easy | 2026-10-23 |
 | [Last Key Standing](./practice/sql/last-key-standing) | SQL | Easy | 2026-10-23 |
