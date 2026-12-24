@@ -99,7 +99,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bonny_toucan_2470), commit
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-10-17 |
 | [Unique Searchers](./practice/sql/unique-searchers) | SQL | Easy | 2026-10-17 |
 | [Model Students](./practice/sql/model-students) | SQL | Medium | 2026-10-17 |
-| [Annual Cloud Spend](./practice/sql/annual-cloud-spend) | SQL | Easy | 2026-10-17 |
+| [The Cloud Years](./practice/sql/the-cloud-years) | SQL | Easy | 2026-10-17 |
 | [Personal Best](./practice/data_modeling/personal-best) | Data Modeling | Medium | 2026-10-17 |
 | [Where Everyone Was](./practice/data_modeling/where-everyone-was) | Data Modeling | Easy | 2026-10-17 |
 | [The Dominant Signal](./practice/python/the-dominant-signal) | Python | Medium | 2026-10-17 |
